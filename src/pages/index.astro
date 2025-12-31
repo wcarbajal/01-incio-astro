@@ -1,10 +1,10 @@
 ---
 import MainLayouts from '../layouts/MainLayouts.astro';
-const { title, description } = Astro.props;
+
 ---
 
-<MainLayouts title={title} description={description}>
-  <h1>{title}</h1>
-  <h2>Post author: {description}</h2>
-  <slot />
+<MainLayouts title="Home" description="Bienvenido al home">
+  <h1>Home</h1>
+  <h2>Author: Wuilmer Carbajal</h2>
+  
 </MainLayouts>

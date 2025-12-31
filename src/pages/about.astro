@@ -1,18 +1,16 @@
 ---
-import NavBar from "../components/NavBar.astro";
+import CustomTitle from "../components/CustomTitle.astro";
+import MainLayouts from "../layouts/MainLayouts.astro";
 ---
 
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="generator" content={Astro.generator} />
-    <title>About</title>
-  </head>
-  <body>
-    <NavBar />
+<MainLayouts title="About" description="Learn more about us">
+  <h1>About Us</h1>
+  <CustomTitle title="About" />
+  <h2>Author: Wuilmer Carbajal</h2>
+</MainLayouts>
 
-    <h1>About</h1>
-  </body>
-</html>
+<style is:inline>
+  h1 {
+    color: red;
+  }
+</style>
